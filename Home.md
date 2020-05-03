@@ -46,3 +46,13 @@ Welcome to the daily-learning wiki!
 | `updated_at` | datetime | not null |
 
  + has many `books`
+
+## `parshios`
+## `perakim`
+## `pesukim`
+## `haftoros`
+
+<!--
+## `tehillims`
+## `tanya`
+-->
