@@ -64,7 +64,7 @@ Welcome to the daily-learning wiki!
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | not null, primary key |
-| `aliyah_number` | string | not null |
+| `aliyah_number` | integer | not null |
 | `parsha_id` | integer | not null, indexed, foreign key |
 | `start_perek_id` | integer | not null, indexed, foreign key |
 | `start_pasuk_id` | integer | not null, indexed, foreign key |
@@ -108,7 +108,7 @@ Welcome to the daily-learning wiki!
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | not null, primary key |
-| `day_number` | string | not null |
+| `day_number` | integer | not null |
 | `start_perek_id` | integer | not null, indexed, foreign key |
 | `start_pasuk_id` | integer | indexed, foreign key |
 | `end_perek_id` | integer | not null, indexed, foreign key |
