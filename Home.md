@@ -56,9 +56,18 @@ Welcome to the daily-learning wiki!
 | `title_he` | string | not null |
 | `title_he_tr` | string | not null |
 | `description` | string | not null |
-| `content` | string | not null | 
+| `content` | string | not null |
+| `start_perek_id` | integer | not null, indexed, foreign key |
+| `start_pasuk_id` | integer | not null, indexed, foreign key |
+| `end_perek_id` | integer | not null, indexed, foreign key |
+| `end_pasuk_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+
+ + index on `start_perek_id`
+ + index on `start_pasuk_id`
+ + index on `end_perek_id`
+ + index on `end_pasuk_id`
 
 ## `perakim`
 
@@ -68,6 +77,8 @@ Welcome to the daily-learning wiki!
 | `book_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+
+ + index on `book_id`
 
 ## `pesukim`
 
