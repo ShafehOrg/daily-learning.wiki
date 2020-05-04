@@ -48,8 +48,41 @@ Welcome to the daily-learning wiki!
  + has many `books`
 
 ## `parshios`
+
+| column name | data type | details |
+|---|---|---|
+| `id` | integer | not null, primary key |
+| `title_en` | string | not null |
+| `title_he` | string | not null |
+| `title_he_tr` | string | not null |
+| `description` | string | not null |
+| `content` | string | not null | 
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
 ## `perakim`
+
+| column name | data type | details |
+|---|---|---|
+| `id` | integer | not null, primary key |
+| `book_id` | integer | not null, indexed, foreign key |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
 ## `pesukim`
+
+| column name | data type | details |
+|---|---|---|
+| `id` | integer | not null, primary key |
+| `text_he` | string | not null |
+| `text_en` | string | not null |
+| `unkelos` | string | not null |
+| `perek_id` | integer | not null, indexed, foreign key |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+ + index on `perek_id`
+
 ## `haftoros`
 
 <!--
