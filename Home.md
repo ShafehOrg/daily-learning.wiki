@@ -103,7 +103,22 @@ Welcome to the daily-learning wiki!
 ## `haftoros`
 > this is essentially structured like a parsha/aliya
 
+## `tehillim`
+
+| column name | data type | details |
+|---|---|---|
+| `id` | integer | not null, primary key |
+| `day_number` | string | not null |
+| `start_perek_id` | integer | not null, indexed, foreign key |
+| `start_pasuk_id` | integer | indexed, foreign key |
+| `end_perek_id` | integer | not null, indexed, foreign key |
+| `end_pasuk_id` | integer | indexed, foreign key |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+belongs_to :start_pasuk_id, optional: true
+belongs_to :end_pasuk_id, optional: true
+
 <!--
-## `tehillims`
 ## `tanya`
 -->
