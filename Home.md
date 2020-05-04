@@ -80,6 +80,7 @@ Welcome to the daily-learning wiki!
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | not null, primary key |
+| `perek_number` | integer | not null |
 | `book_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
