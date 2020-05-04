@@ -101,6 +101,7 @@ Welcome to the daily-learning wiki!
  + index on `perek_id`
 
 ## `haftoros`
+> this is essentially structured like a parsha/aliya
 
 <!--
 ## `tehillims`
