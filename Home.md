@@ -33,7 +33,7 @@ Welcome to the daily-learning wiki!
 
  + index on `section_id`
 
-## `sections`
+## `sections` of tanach
 
 | column name | data type | details |
 |---|---|---|
