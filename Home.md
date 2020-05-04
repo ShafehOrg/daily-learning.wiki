@@ -6,7 +6,7 @@ Welcome to the daily-learning wiki!
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | not null, primary key |
-| `name` | string | not null |
+| `name` | string |  |
 | `username` | string | not null, indexed, unique |
 | `email` | string | not null, indexed, unique |     
 | `password_digest` | string | not null |
@@ -116,8 +116,9 @@ Welcome to the daily-learning wiki!
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-belongs_to :start_pasuk_id, optional: true
-belongs_to :end_pasuk_id, optional: true
+`belongs_to :start_pasuk_id, optional: true`
+
+`belongs_to :end_pasuk_id, optional: true`
 
 <!--
 ## `tanya`
