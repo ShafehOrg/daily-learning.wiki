@@ -56,7 +56,16 @@ Welcome to the daily-learning wiki!
 | `title_he` | string | not null |
 | `title_he_tr` | string | not null |
 | `description` | string | not null |
-| `content` | string | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+## `aliyos`
+
+| column name | data type | details |
+|---|---|---|
+| `id` | integer | not null, primary key |
+| `aliyah_number` | string | not null |
+| `parsha_id` | integer | not null, indexed, foreign key |
 | `start_perek_id` | integer | not null, indexed, foreign key |
 | `start_pasuk_id` | integer | not null, indexed, foreign key |
 | `end_perek_id` | integer | not null, indexed, foreign key |
@@ -64,10 +73,7 @@ Welcome to the daily-learning wiki!
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
- + index on `start_perek_id`
- + index on `start_pasuk_id`
- + index on `end_perek_id`
- + index on `end_pasuk_id`
+ + index on `parsha_id`
 
 ## `perakim`
 
