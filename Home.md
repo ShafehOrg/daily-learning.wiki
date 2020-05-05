@@ -66,10 +66,10 @@ Welcome to the daily-learning wiki!
 | `id` | integer | not null, primary key |
 | `aliyah_number` | integer | not null |
 | `parsha_id` | integer | not null, indexed, foreign key |
-| `start_perek_id` | integer | not null, indexed, foreign key |
-| `start_pasuk_id` | integer | not null, indexed, foreign key |
-| `end_perek_id` | integer | not null, indexed, foreign key |
-| `end_pasuk_id` | integer | not null, indexed, foreign key |
+| `start_perek` | integer | not null |
+| `start_pasuk` | integer | not null |
+| `end_perek` | integer | not null |
+| `end_pasuk` | integer | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
@@ -110,16 +110,15 @@ Welcome to the daily-learning wiki!
 |---|---|---|
 | `id` | integer | not null, primary key |
 | `day_number` | integer | not null |
-| `start_perek_id` | integer | not null, indexed, foreign key |
-| `start_pasuk_id` | integer | indexed, foreign key |
-| `end_perek_id` | integer | not null, indexed, foreign key |
-| `end_pasuk_id` | integer | indexed, foreign key |
+| `start_perek` | integer | not null |
+| `start_pasuk` | integer | |
+| `end_perek` | integer | not null |
+| `end_pasuk` | integer | |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-`belongs_to :start_pasuk_id, optional: true`
-
-`belongs_to :end_pasuk_id, optional: true`
+* `belongs_to :start_pasuk_id, optional: true`
+* `belongs_to :end_pasuk_id, optional: true`
 
 <!--
 ## `tanya`
