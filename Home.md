@@ -120,6 +120,18 @@ Welcome to the daily-learning wiki!
 * `belongs_to :start_pasuk_id, optional: true`
 * `belongs_to :end_pasuk_id, optional: true`
 
+## `aliya_pesukim`
+
+| column name | data type | details |
+|---|---|---|
+| `aliya_id` | bigint | not null |
+| `pasuk_id` | bigint | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+ + index on `aliya_id`
+ + index on `pasuk_id`
+
 <!--
 ## `tanya`
 -->
