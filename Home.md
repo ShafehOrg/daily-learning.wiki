@@ -75,18 +75,6 @@ Welcome to the daily-learning wiki!
 
  + index on `parsha_id`
 
-## `perakim`
-
-| column name | data type | details |
-|---|---|---|
-| `id` | integer | not null, primary key |
-| `perek_number` | integer | not null |
-| `book_id` | integer | not null, indexed, foreign key |
-| `created_at` | datetime | not null |
-| `updated_at` | datetime | not null |
-
- + index on `book_id`
-
 ## `pesukim`
 
 | column name | data type | details |
@@ -95,11 +83,11 @@ Welcome to the daily-learning wiki!
 | `text_he` | string | not null |
 | `text_en` | string | not null |
 | `unkelos` | string | not null |
-| `perek_id` | integer | not null, indexed, foreign key |
+| `book_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
- + index on `perek_id`
+ + index on `book_id`
 
 ## `haftoros`
 > this is essentially structured like a parsha/aliya
